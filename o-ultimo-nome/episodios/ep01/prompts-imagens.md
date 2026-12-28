@@ -10,7 +10,7 @@
 Yuki sorrindo na plataforma do metrô. A sombra dela falha como lâmpada.
 
 ```
-Yuki, a 19-year-old young woman with short brown hair, brown eyes, red scarf, beige coat, vintage film camera hanging from her neck, smiling at the viewer on an empty subway platform at night, her long shadow clearly visible on the floor in front of her, warm light on her face, cold blue background. Original anime film still, vertical 9:16 composition, clean line art, soft cel shading, cinematic lighting, cold blue night palette, main subject centred with empty space at the top and bottom. No text, no letters, no logo, no watermark.
+Yuki, a 19-year-old young woman with long copper-red hair in two braids, green eyes, light freckles, red scarf, beige coat, vintage film camera hanging from her neck, smiling at the viewer on an empty subway platform at night, her long shadow clearly visible on the floor in front of her, warm light on her face, cold blue background. Original anime film still, vertical 9:16 composition, clean line art, soft cel shading, cinematic lighting, cold blue night palette, main subject centred with empty space at the top and bottom. No text, no letters, no logo, no watermark.
 ```
 
 ## Cena 2
@@ -58,7 +58,7 @@ A woman in her thirties sitting alone at a small kitchen table set for two, one 
 Ren vê a sombra de Yuki piscando. Relógio: 23h48.
 
 ```
-Ren, a 19-year-old young man with messy black hair, grey eyes, long navy blue coat over a grey turtleneck, black ink stains on the fingers of his left hand, seen from behind over his shoulder with a shocked posture, looking at Yuki, a 19-year-old young woman with short brown hair, brown eyes, red scarf, beige coat, vintage film camera hanging from her neck, who stands a few metres away laughing, her long shadow stretching toward him on the subway platform floor. Original anime film still, vertical 9:16 composition, clean line art, soft cel shading, cinematic lighting, cold blue night palette, main subject centred with empty space at the top and bottom. No text, no letters, no logo, no watermark.
+Ren, a 19-year-old young man with messy black hair, grey eyes, long navy blue coat over a grey turtleneck, black ink stains on the fingers of his left hand, seen from behind over his shoulder with a shocked posture, looking at Yuki, a 19-year-old young woman with long copper-red hair in two braids, green eyes, light freckles, red scarf, beige coat, vintage film camera hanging from her neck, who stands a few metres away laughing, her long shadow stretching toward him on the subway platform floor. Original anime film still, vertical 9:16 composition, clean line art, soft cel shading, cinematic lighting, cold blue night palette, main subject centred with empty space at the top and bottom. No text, no letters, no logo, no watermark.
 ```
 
 ## Cena 8
@@ -82,7 +82,7 @@ Ren, a 19-year-old young man with messy black hair, grey eyes, long navy blue co
 Três lembranças dos dois. Ren vai sumindo de cada uma.
 
 ```
-Warm nostalgic scene at sunset on a school rooftop, Ren, a 19-year-old young man with messy black hair, grey eyes, long navy blue coat over a grey turtleneck, black ink stains on the fingers of his left hand, and Yuki, a 19-year-old young woman with short brown hair, brown eyes, red scarf, beige coat, vintage film camera hanging from her neck, laughing together side by side, soft golden light, slightly faded like an old memory. Original anime film still, vertical 9:16 composition, clean line art, soft cel shading, cinematic lighting, cold blue night palette, main subject centred with empty space at the top and bottom. No text, no letters, no logo, no watermark.
+Warm nostalgic scene at sunset on a school rooftop, Ren, a 19-year-old young man with messy black hair, grey eyes, long navy blue coat over a grey turtleneck, black ink stains on the fingers of his left hand, and Yuki, a 19-year-old young woman with long copper-red hair in two braids, green eyes, light freckles, red scarf, beige coat, vintage film camera hanging from her neck, laughing together side by side, soft golden light, slightly faded like an old memory. Original anime film still, vertical 9:16 composition, clean line art, soft cel shading, cinematic lighting, cold blue night palette, main subject centred with empty space at the top and bottom. No text, no letters, no logo, no watermark.
 ```
 
 ## Cena 11
@@ -90,7 +90,7 @@ Warm nostalgic scene at sunset on a school rooftop, Ren, a 19-year-old young man
 A sombra de Yuki acende inteira. Relógio: 00h00.
 
 ```
-Yuki, a 19-year-old young woman with short brown hair, brown eyes, red scarf, beige coat, vintage film camera hanging from her neck, standing on a subway platform, looking around slightly confused, a strong and complete shadow under her, warm golden light rising from the floor. Original anime film still, vertical 9:16 composition, clean line art, soft cel shading, cinematic lighting, cold blue night palette, main subject centred with empty space at the top and bottom. No text, no letters, no logo, no watermark.
+Yuki, a 19-year-old young woman with long copper-red hair in two braids, green eyes, light freckles, red scarf, beige coat, vintage film camera hanging from her neck, standing on a subway platform, looking around slightly confused, a strong and complete shadow under her, warm golden light rising from the floor. Original anime film still, vertical 9:16 composition, clean line art, soft cel shading, cinematic lighting, cold blue night palette, main subject centred with empty space at the top and bottom. No text, no letters, no logo, no watermark.
 ```
 
 ## Cena 12
@@ -98,7 +98,7 @@ Yuki, a 19-year-old young woman with short brown hair, brown eyes, red scarf, be
 Yuki olha para Ren como para um estranho.
 
 ```
-Medium close-up of Yuki, a 19-year-old young woman with short brown hair, brown eyes, red scarf, beige coat, vintage film camera hanging from her neck, looking at the viewer with a polite, puzzled smile, as if looking at a stranger, subway lights blurred behind her. Original anime film still, vertical 9:16 composition, clean line art, soft cel shading, cinematic lighting, cold blue night palette, main subject centred with empty space at the top and bottom. No text, no letters, no logo, no watermark.
+Medium close-up of Yuki, a 19-year-old young woman with long copper-red hair in two braids, green eyes, light freckles, red scarf, beige coat, vintage film camera hanging from her neck, looking at the viewer with a polite, puzzled smile, as if looking at a stranger, subway lights blurred behind her. Original anime film still, vertical 9:16 composition, clean line art, soft cel shading, cinematic lighting, cold blue night palette, main subject centred with empty space at the top and bottom. No text, no letters, no logo, no watermark.
 ```
 
 ## Cena 13
